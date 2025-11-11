@@ -1,0 +1,21 @@
+#include <stdio.h>
+void show_syntax_error() {
+    printf("Syntax Error Example: Missing semicolon"); 
+    printf("This line won't compile.\n");
+} 
+void show_runtime_error() {
+    int a = 10;
+    int b = 0;
+    int result = a / b;
+    printf("Run-Time Error Example: Result: %d\n", result);
+}
+void show_logical_error() {
+    int length = 5;
+    int width = 4; 
+    int area = length + width; 
+    printf("Logical Error Example: Area is %d (Expected 20, Got 9)\n", area);
+}
+int main() {
+    show_logical_error();
+ return 0;
+}
